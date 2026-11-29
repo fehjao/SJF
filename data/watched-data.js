@@ -37,11 +37,21 @@ const watchedData = [
   {
     "title": "Código: Vingança",
     "image": "img/watched/watched-mutiny.png",
-    "description": "Foi um momento muito bom, independente que tivemos que sair perto do final. Esse careca é brabo!"
+    "description": "Foi um momento muito bom, independente que tivemos que sair perto do final. O careca é brabo!"
   },
   {
     "title": "Fullmetal Alchemist Brotherhood",
     "image": "img/watched/watched-fullmetal.png",
     "description": "Esse foi bem longo. Foi muito bom dividir esse tempo juntos por todas essas noites."
+  },
+  {
+    "title": "Queda Livre: A Tragédia do Caso Boeing",
+    "image": "img/watched/watched-boeing.png",
+    "description": "Era para uma atividade de faculdade, mas mesmo assim assitimos juntos."
+  },
+  {
+    "title": "Jogos Vorazes: Amanhecer na Colheita",
+    "image": "img/watched/watched-hunger-games-sunrise.png",
+    "description": "Dia de almoço, sinuca e Jogos Vorazes. Filme trágico, mas muito bom. A gente não sobreviveria aos jogos!"
   },
 ];
