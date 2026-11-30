@@ -29,4 +29,7 @@ const galleryImages = [
   'gallery/p28.png',
   'gallery/p29.png',
   'gallery/p30.png',
+  'gallery/p31.png',
+  'gallery/p32.png',
+  'gallery/p33.png',
 ];

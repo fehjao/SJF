@@ -54,4 +54,9 @@ const watchedData = [
     "image": "img/watched/watched-hunger-games-sunrise.png",
     "description": "Dia de almoço, sinuca e Jogos Vorazes. Filme trágico, mas muito bom. A gente não sobreviveria aos jogos!"
   },
+  {
+    "title": "Solo Leveling 1º e 2º Temporada",
+    "image": "img/watched/watched-solo-leveling.png",
+    "description": "Muita luta e animação bem feita. Fiquei encucado em ver esse dublador fazendo um papel sério."
+  },
 ];
