@@ -1,5 +1,3 @@
-/* --- Estilos do Caça Palavras --- */
-
 .ws-wrapper {
   display: flex;
   flex-direction: column;
@@ -39,14 +37,12 @@
   transition: color 0.2s ease;
 }
 
-/* Letra fica acima do pseudo-elemento de destaque */
 .ws-cell span {
   position: relative;
   z-index: 2;
   pointer-events: none;
 }
 
-/* Cápsula de Highlight com pseudo-elemento ::before */
 .ws-cell.highlighted::before {
   content: '';
   position: absolute;
@@ -59,7 +55,6 @@
   color: #FFE5A0;
 }
 
-/* --- Palavras Horizontais (inset no topo e base para deixar mais fina e criar espaço entre linhas vizinhas) --- */
 .ws-cell.highlighted.hl-start-h::before {
   top: 14%;
   bottom: 14%;
@@ -85,7 +80,6 @@
   border-bottom-right-radius: 999px;
 }
 
-/* --- Palavras Verticais (inset nas laterais esquerda e direita para afinar e criar espaço entre colunas vizinhas) --- */
 .ws-cell.highlighted.hl-start-v::before {
   left: 14%;
   right: 14%;
