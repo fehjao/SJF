@@ -361,19 +361,17 @@ a:hover {
   box-sizing: border-box;
 }
 
-/* Container Pai: Organiza lado a lado e quebra para a linha de baixo automaticamente */
 .post-it-container {
   display: flex;
-  flex-wrap: wrap; /* Faz os itens irem para a linha de baixo quando faltar espaço */
-  gap: 24px;       /* Espaçamento entre os post-its (horizontal e vertical) */
-  padding: 20px;   /* Respiro ao redor de todo o conjunto */
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 20px;
 }
 
-/* O Post-it Individual */
 .post-it {
   position: relative;
-  width: 220px;          /* Largura fixa base */
-  aspect-ratio: 1 / 1;   /* Mantém sempre quadrado (altura igual à largura) */
+  width: 220px;
+  aspect-ratio: 1 / 1;
   
   background-color: #f5de9e;
   padding: 30px 20px 20px 20px;
@@ -407,9 +405,9 @@ a:hover {
   position: relative;
   max-width: 700px;
   margin: 40px auto;
-  padding: 40px 0; /* Padding vertical para a linha sobressair no topo e na base */
+  padding: 40px 0;
 }
-/* A Linha Vertical central contínua (vai do topo ao fundo da .timeline) */
+
 .timeline::before {
   content: '';
   position: absolute;
@@ -420,7 +418,7 @@ a:hover {
   background-color: #B7A573;
   transform: translateX(-50%);
 }
-/* Cada linha da timeline */
+
 .timeline-item {
   display: flex;
   align-items: center;
@@ -428,15 +426,15 @@ a:hover {
   margin-bottom: 50px;
   position: relative;
 }
-/* Inverte os lados quando tem a classe .reverse */
+
 .timeline-item.reverse {
   flex-direction: row-reverse;
 }
-/* Alinhamento do conteúdo de cada lado */
+
 .timeline-image {
   width: 42%;
   display: flex;
-  justify-content: flex-end; /* Alinha a imagem perto da linha central */
+  justify-content: flex-end;
 }
 .timeline-item.reverse .timeline-image {
   justify-content: flex-start;
@@ -444,20 +442,18 @@ a:hover {
 .timeline-content {
   width: 42%;
   text-align: left;
-  /* Sem caixa, fundo ou borda quadrada */
 }
 .timeline-item.reverse .timeline-content {
-  text-align: right; /* Opcional: alinha texto à direita quando fica do lado esquerdo */
+  text-align: right;
 }
-/* Imagem menor e com cantos levemente arredondados */
 .timeline-image img {
-  width: 140px;          /* Largura fixa pequena */
-  height: 140px;         /* Altura fixa */
-  object-fit: cover;     /* Mantém proporção da foto */
-  border-radius: 8px;    /* Cantos ligeiramente arredondados */
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
-/* Texto menor e sem caixas */
+
 .timeline-content h2 {
   font-size: 18px;
   font-weight: 700;
@@ -470,7 +466,7 @@ a:hover {
   line-height: 1.4;
   opacity: 0.9;
 }
-/* Marcador (pontinho central sobre a linha) */
+
 .timeline-marker {
   position: absolute;
   left: 50%;
@@ -483,7 +479,7 @@ a:hover {
   transform: translate(-50%, -50%);
   z-index: 1;
 }
-/* Ajuste Responsivo para telas pequenas (Celulares) */
+
 @media (max-width: 600px) {
   .timeline::before {
     left: 20px;
@@ -591,49 +587,4 @@ a:hover {
   .tube-main-player {
     max-width: 100%;
   }
-}
-
-/* Efeito de neve caindo */
-body::before,
-body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 9999;
-  background-repeat: repeat;
-}
-
-body::before {
-  background-image:
-    radial-gradient(4px 4px at 40px 60px, rgba(255, 255, 255, 0.9) 50%, transparent 100%),
-    radial-gradient(5px 5px at 140px 180px, rgba(255, 255, 255, 0.85) 50%, transparent 100%),
-    radial-gradient(3px 3px at 240px 90px, rgba(255, 255, 255, 0.8) 50%, transparent 100%),
-    radial-gradient(4px 4px at 330px 260px, rgba(255, 255, 255, 0.9) 50%, transparent 100%),
-    radial-gradient(5px 5px at 80px 310px, rgba(255, 255, 255, 0.85) 50%, transparent 100%),
-    radial-gradient(3px 3px at 210px 350px, rgba(255, 255, 255, 0.8) 50%, transparent 100%);
-  background-size: 400px 400px;
-  animation: snow-front 8s linear infinite;
-}
-
-body::after {
-  background-image:
-    radial-gradient(2.5px 2.5px at 30px 40px, rgba(255, 255, 255, 0.7) 50%, transparent 100%),
-    radial-gradient(3px 3px at 110px 130px, rgba(255, 255, 255, 0.65) 50%, transparent 100%),
-    radial-gradient(2px 2px at 190px 70px, rgba(255, 255, 255, 0.6) 50%, transparent 100%),
-    radial-gradient(3px 3px at 260px 210px, rgba(255, 255, 255, 0.7) 50%, transparent 100%),
-    radial-gradient(2.5px 2.5px at 70px 240px, rgba(255, 255, 255, 0.65) 50%, transparent 100%),
-    radial-gradient(2px 2px at 160px 280px, rgba(255, 255, 255, 0.6) 50%, transparent 100%);
-  background-size: 300px 300px;
-  animation: snow-back 14s linear infinite;
-}
-
-@keyframes snow-front {
-  from { background-position: 0 0; }
-  to { background-position: 400px 400px; }
-}
-
-@keyframes snow-back {
-  from { background-position: 0 0; }
-  to { background-position: -300px 300px; }
 }

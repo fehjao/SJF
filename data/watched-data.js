@@ -57,6 +57,11 @@ const watchedData = [
   {
     "title": "Solo Leveling 1º e 2º Temporada",
     "image": "img/watched/watched-solo-leveling.png",
-    "description": "Muita luta e animação bem feita. Fiquei encucado em ver esse dublador fazendo um papel sério."
+    "description": "Muita luta e animação bem feita. Esse dublador não costuma fazer papéis sérios."
+  },
+  {
+    "title": "Truque de Mestre 3",
+    "image": "img/watched/watched-truque-de-mestre-3.png",
+    "description": "Assistimos na roça no primerio dia no ano, foi um dia incrível. Os cavaleiros voltaram de novo!"
   },
 ];
