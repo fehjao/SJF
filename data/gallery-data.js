@@ -41,4 +41,10 @@ const galleryImages = [
   'gallery/p40.png',
   'gallery/p41.png',
   'gallery/p42.png',
+  'gallery/p43.png',
+  'gallery/p44.png',
+  'gallery/p45.png',
+  'gallery/p46.png',
+  'gallery/p47.png',
+  'gallery/p48.png',
 ];
